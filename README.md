@@ -1,40 +1,62 @@
-## Hoàng Thị Trà My
+<div align="center">
 
-Web Developer, định hướng Backend (PHP / Laravel).
+# Hoàng Thị Trà My
 
-Mình xây dựng ứng dụng web từ thiết kế cơ sở dữ liệu, REST API đến giao diện và triển khai. Hai dự án dưới đây đều đang chạy thực tế và có thể dùng thử.
+**Web Developer &nbsp;|&nbsp; Backend PHP / Laravel**
 
-### Kỹ năng
+[SportBook (demo)](https://sportbook-s9m2.onrender.com) &nbsp;·&nbsp; [TDT Hub (website)](https://truongthpttongduytan.page.gd) &nbsp;·&nbsp; [GitHub](https://github.com/hoangthitramy)
+
+</div>
+
+<br>
+
+Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh nghiệm tự xây dựng sản phẩm hoàn chỉnh: thiết kế cơ sở dữ liệu, phát triển REST API, tích hợp thanh toán, làm giao diện và triển khai lên máy chủ. Cả hai dự án dưới đây đều đang hoạt động và có thể truy cập trực tiếp.
+
+<br>
+
+## Kỹ năng
+
+| Lĩnh vực | Công nghệ |
+|:--|:--|
+| Backend | PHP 8, Laravel, REST API, Sanctum, Queue, Node.js, Express |
+| Cơ sở dữ liệu | MySQL, thiết kế schema, transaction, xử lý đồng thời |
+| Frontend | HTML, CSS, JavaScript, Blade, Alpine.js, Socket.IO, PWA |
+| Triển khai | Docker, GitHub Actions, Render, Git |
+| Tích hợp | VNPay, SMTP / email |
+
+<br>
+
+## Dự án
+
+### SportBook &nbsp;—&nbsp; Hệ thống đặt sân thể thao trực tuyến
+
+<img src="https://raw.githubusercontent.com/hoangthitramy/sportbook/HEAD/docs/screenshots/cover.png" alt="SportBook" width="100%">
 
 | | |
-|---|---|
-| **Backend** | PHP 8, Laravel, REST API, Laravel Sanctum, Queue, Node.js, Express |
-| **Cơ sở dữ liệu** | MySQL, thiết kế schema, transaction, khóa dòng (`lockForUpdate`) |
-| **Frontend** | HTML, CSS, JavaScript, Blade, Alpine.js, Socket.IO, PWA |
-| **Triển khai** | Docker, GitHub Actions (CI), Render, Git |
-| **Tích hợp** | Cổng thanh toán VNPay, gửi email SMTP |
+|:--|:--|
+| **Loại dự án** | Cá nhân, thực hiện toàn bộ |
+| **Công nghệ** | Laravel 13, MySQL, Sanctum, Node.js, Socket.IO, VNPay, Docker, GitHub Actions |
+| **Liên kết** | [Demo](https://sportbook-s9m2.onrender.com) &nbsp;·&nbsp; [Tài liệu API](https://sportbook-s9m2.onrender.com/docs/api) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/sportbook) |
 
-### Dự án
+- Xây dựng REST API cho hai nhóm người dùng: người chơi đặt sân và chủ sân quản lý
+- Đồng bộ lịch sân theo thời gian thực bằng Socket.IO khi có lượt đặt hoặc hủy
+- Tích hợp đặt cọc qua VNPay, xử lý IPN, giữ chỗ có thời hạn và quản lý vòng đời đơn đặt
+- Ngăn trùng lịch bằng transaction và khóa dòng (`lockForUpdate`), áp dụng cho cả đơn online và đơn tại quầy
+- Thiết lập CI với GitHub Actions, đóng gói và triển khai bằng Docker
 
-**[SportBook](https://github.com/hoangthitramy/sportbook)**: hệ thống đặt sân thể thao trực tuyến<br>
-*Laravel 13, MySQL, Sanctum, Node.js, Socket.IO, VNPay, Docker, GitHub Actions*<br>
-Demo: [sportbook-s9m2.onrender.com](https://sportbook-s9m2.onrender.com) | [Tài liệu API](https://sportbook-s9m2.onrender.com/docs/api)
+<br>
 
-- Lịch sân cập nhật theo thời gian thực qua Socket.IO khi có người đặt hoặc hủy
-- Giữ chỗ 10 phút, đặt cọc qua VNPay, xử lý IPN; quản lý trạng thái đơn từ giữ chỗ đến hoàn thành, hủy hoặc vắng mặt
-- Ngăn đặt trùng giờ bằng transaction và khóa dòng, áp dụng cho cả đơn online lẫn đơn đặt tại quầy
-- Trang quản lý cho chủ sân: doanh thu, tỷ lệ lấp đầy, bảng giá theo khung giờ
-- Gửi email xác nhận qua queue, chạy kiểm thử tự động bằng GitHub Actions, đóng gói bằng Docker
+### TDT Hub &nbsp;—&nbsp; Website cộng đồng học sinh THPT Tống Duy Tân
 
-**[TDT Hub](https://github.com/hoangthitramy/tdt-hub)**: website cộng đồng cho học sinh THPT Tống Duy Tân<br>
-*PHP 8 (không dùng framework), MySQL/PDO, JavaScript, PWA*<br>
-Website: [truongthpttongduytan.page.gd](https://truongthpttongduytan.page.gd), đang vận hành với người dùng thật
+<img src="assets/tdt-hub.png" alt="TDT Hub" width="100%">
 
-- Bảng tin, hỏi đáp, kho tài liệu ôn thi, câu lạc bộ, danh bạ cựu học sinh, trang quản trị duyệt nội dung
-- Tự xây dựng router, SMTP client kèm hàng đợi email, cơ chế nâng cấp cơ sở dữ liệu theo phiên bản
-- Hỗ trợ cài đặt như ứng dụng trên điện thoại và truy cập ngoại tuyến (PWA)
-- Bảo mật: mã hóa mật khẩu bcrypt, chống CSRF, giới hạn tần suất đăng nhập, kiểm soát file upload, header CSP/HSTS
+| | |
+|:--|:--|
+| **Loại dự án** | Cá nhân, đang vận hành với người dùng thật |
+| **Công nghệ** | PHP 8 (không dùng framework), MySQL / PDO, JavaScript, PWA |
+| **Liên kết** | [Website](https://truongthpttongduytan.page.gd) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/tdt-hub) |
 
-### Liên hệ
-
-GitHub: [github.com/hoangthitramy](https://github.com/hoangthitramy)
+- Phát triển các chức năng bảng tin, hỏi đáp, kho tài liệu ôn thi, câu lạc bộ, danh bạ cựu học sinh và trang quản trị
+- Tự xây dựng router, SMTP client có hàng đợi email và cơ chế nâng cấp cơ sở dữ liệu theo phiên bản
+- Hỗ trợ cài đặt trên điện thoại và truy cập ngoại tuyến (PWA), giao diện sáng / tối
+- Bảo mật: bcrypt, chống CSRF, giới hạn tần suất đăng nhập, kiểm soát tệp tải lên, header CSP / HSTS
