@@ -46,6 +46,24 @@ Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh
 
 <br>
 
+### ParcelHub &nbsp;—&nbsp; Hệ thống quản lý chuyển phát
+
+<img src="https://raw.githubusercontent.com/hoangthitramy/parcelhub/HEAD/docs/screenshots/admin-reports.png" alt="ParcelHub" width="100%">
+
+| | |
+|:--|:--|
+| **Loại dự án** | Cá nhân, từ phân tích use case đến cài đặt |
+| **Công nghệ** | Laravel 13, MySQL, Sanctum, Blade, Docker, GitHub Actions |
+| **Liên kết** | [Mã nguồn](https://github.com/hoangthitramy/parcelhub) |
+
+- Phân tích 6 tác nhân, 16 use case; mỗi vai trò (khách hàng, quầy, bưu tá, bưu cục, tài xế, quản trị) có màn hình làm việc riêng
+- Tạo đơn kèm tính cước theo vùng, khối lượng quy đổi và dự đoán tuyến đi bằng thuật toán Dijkstra trên mạng lưới bưu cục
+- Chia chọn, đóng túi theo tuyến; chặn bỏ nhầm túi, giao túi lên xe sai hướng; tài xế báo sự cố tự lùi giờ giao của hàng trên xe
+- Tự chuyển hoàn sau 3 lần phát không thành công; in phiếu gửi có mã vạch Code 128
+- Trang tổng quan với biểu đồ sản lượng, doanh thu, tỷ lệ đúng hẹn; 35 test tự động chạy trên CI
+
+<br>
+
 ### TDT Hub &nbsp;—&nbsp; Website cộng đồng học sinh THPT Tống Duy Tân
 
 <img src="assets/tdt-hub.png" alt="TDT Hub" width="100%">
