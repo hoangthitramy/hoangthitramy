@@ -60,7 +60,8 @@ Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh
 - Tạo đơn kèm tính cước theo vùng, khối lượng quy đổi và dự đoán tuyến đi bằng thuật toán Dijkstra trên mạng lưới bưu cục
 - Chia chọn, đóng túi theo tuyến; chặn bỏ nhầm túi, giao túi lên xe sai hướng; tài xế báo sự cố tự lùi giờ giao của hàng trên xe
 - Tự chuyển hoàn sau 3 lần phát không thành công; in phiếu gửi có mã vạch Code 128
-- Trang tổng quan với biểu đồ sản lượng, doanh thu, tỷ lệ đúng hẹn; 35 test tự động chạy trên CI
+- Đối soát tiền thu hộ giữa bưu tá và bưu cục: số tiền đếm phải khớp sổ mới lập được phiếu nộp
+- Trang tổng quan với biểu đồ sản lượng, doanh thu, tỷ lệ đúng hẹn; 40 test tự động, CI build và chạy thử image Docker
 
 <br>
 
