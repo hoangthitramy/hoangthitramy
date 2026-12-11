@@ -4,13 +4,13 @@
 
 **Web Developer &nbsp;|&nbsp; Backend PHP / Laravel**
 
-[SportBook (demo)](https://sportbook-s9m2.onrender.com) &nbsp;·&nbsp; [TDT Hub (website)](https://truongthpttongduytan.page.gd) &nbsp;·&nbsp; [GitHub](https://github.com/hoangthitramy)
+[SportBook (demo)](https://sportbook-s9m2.onrender.com) &nbsp;·&nbsp; [ParcelHub (demo)](https://parcelhub.onrender.com) &nbsp;·&nbsp; [TDT Hub (website)](https://truongthpttongduytan.page.gd) &nbsp;·&nbsp; [GitHub](https://github.com/hoangthitramy)
 
 </div>
 
 <br>
 
-Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh nghiệm tự xây dựng sản phẩm hoàn chỉnh: thiết kế cơ sở dữ liệu, phát triển REST API, tích hợp thanh toán, làm giao diện và triển khai lên máy chủ. Cả hai dự án dưới đây đều đang hoạt động và có thể truy cập trực tiếp.
+Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh nghiệm tự xây dựng sản phẩm hoàn chỉnh: phân tích nghiệp vụ, thiết kế cơ sở dữ liệu, phát triển REST API, tích hợp thanh toán, làm giao diện và triển khai lên máy chủ. Các dự án dưới đây đều đang hoạt động và có thể truy cập trực tiếp.
 
 <br>
 
@@ -18,6 +18,7 @@ Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh
 
 | Lĩnh vực | Công nghệ |
 |:--|:--|
+| Phân tích nghiệp vụ | Use case, đặc tả use case, quy tắc nghiệp vụ, user story (Given / When / Then), ERD, sơ đồ quy trình, ma trận truy vết |
 | Backend | PHP 8, Laravel, REST API, Sanctum, Queue, Node.js, Express |
 | Cơ sở dữ liệu | MySQL, thiết kế schema, transaction, xử lý đồng thời |
 | Frontend | HTML, CSS, JavaScript, Blade, Alpine.js, Socket.IO, PWA |
@@ -54,14 +55,15 @@ Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh
 |:--|:--|
 | **Loại dự án** | Cá nhân, từ phân tích use case đến cài đặt |
 | **Công nghệ** | Laravel 13, MySQL, Sanctum, Blade, Docker, GitHub Actions |
-| **Liên kết** | [Demo](https://parcelhub.onrender.com) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/parcelhub) |
+| **Liên kết** | [Demo](https://parcelhub.onrender.com) &nbsp;·&nbsp; [Tài liệu phân tích nghiệp vụ](https://github.com/hoangthitramy/parcelhub/tree/main/docs/ba) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/parcelhub) |
 
-- Phân tích 6 tác nhân, 16 use case; mỗi vai trò (khách hàng, quầy, bưu tá, bưu cục, tài xế, quản trị) có màn hình làm việc riêng
+- Phân tích 6 tác nhân, 17 use case; bộ tài liệu BA gồm đặc tả use case, 35 quy tắc nghiệp vụ, user story kèm tiêu chí chấp nhận, ERD và ma trận truy vết tới code, test
+- Mỗi vai trò (khách hàng, quầy, bưu tá, bưu cục, tài xế, quản trị) có màn hình làm việc riêng
 - Tạo đơn kèm tính cước theo vùng, khối lượng quy đổi và dự đoán tuyến đi bằng thuật toán Dijkstra trên mạng lưới bưu cục
 - Chia chọn, đóng túi theo tuyến; chặn bỏ nhầm túi, giao túi lên xe sai hướng; tài xế báo sự cố tự lùi giờ giao của hàng trên xe
 - Tự chuyển hoàn sau 3 lần phát không thành công; in phiếu gửi có mã vạch Code 128
 - Đối soát tiền thu hộ giữa bưu tá và bưu cục: số tiền đếm phải khớp sổ mới lập được phiếu nộp
-- Trang tổng quan với biểu đồ sản lượng, doanh thu, tỷ lệ đúng hẹn; 40 test tự động, CI build và chạy thử image Docker
+- Trang tổng quan với biểu đồ sản lượng, doanh thu, tỷ lệ đúng hẹn; 44 test tự động, CI build và chạy thử image Docker
 
 <br>
 
