@@ -54,7 +54,7 @@ Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh
 |:--|:--|
 | **Loại dự án** | Cá nhân, từ phân tích use case đến cài đặt |
 | **Công nghệ** | Laravel 13, MySQL, Sanctum, Blade, Docker, GitHub Actions |
-| **Liên kết** | [Mã nguồn](https://github.com/hoangthitramy/parcelhub) |
+| **Liên kết** | [Bản chạy thử](https://parcelhub.onrender.com) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/parcelhub) |
 
 - Phân tích 6 tác nhân, 16 use case; mỗi vai trò (khách hàng, quầy, bưu tá, bưu cục, tài xế, quản trị) có màn hình làm việc riêng
 - Tạo đơn kèm tính cước theo vùng, khối lượng quy đổi và dự đoán tuyến đi bằng thuật toán Dijkstra trên mạng lưới bưu cục
