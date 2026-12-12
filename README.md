@@ -1,83 +1,114 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Hoàng Thị Trà My — Web Developer, Business Analysis" width="100%">
+</picture>
 
-# Hoàng Thị Trà My
+<p align="center">
+  <a href="https://parcelhub.onrender.com"><b>ParcelHub</b></a> &nbsp;·&nbsp;
+  <a href="https://sportbook-s9m2.onrender.com"><b>SportBook</b></a> &nbsp;·&nbsp;
+  <a href="https://truongthpttongduytan.page.gd"><b>TDT Hub</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/hoangthitramy?tab=repositories">Tất cả repository</a>
+</p>
 
-**Web Developer &nbsp;|&nbsp; Backend PHP / Laravel**
-
-[SportBook (demo)](https://sportbook-s9m2.onrender.com) &nbsp;·&nbsp; [ParcelHub (demo)](https://parcelhub.onrender.com) &nbsp;·&nbsp; [TDT Hub (website)](https://truongthpttongduytan.page.gd) &nbsp;·&nbsp; [GitHub](https://github.com/hoangthitramy)
-
-</div>
+Mình là lập trình viên web, làm chính ở backend với PHP và Laravel. Mình thích đi từ gốc của bài toán: ngồi với nghiệp vụ, viết ra use case và quy tắc, thiết kế dữ liệu, rồi mới cài đặt, viết test và đưa lên máy chủ. Ba sản phẩm bên dưới đều đang chạy, bấm vào là dùng thử được.
 
 <br>
 
-Lập trình viên web, tập trung vào backend với PHP và Laravel. Có kinh nghiệm tự xây dựng sản phẩm hoàn chỉnh: phân tích nghiệp vụ, thiết kế cơ sở dữ liệu, phát triển REST API, tích hợp thanh toán, làm giao diện và triển khai lên máy chủ. Các dự án dưới đây đều đang hoạt động và có thể truy cập trực tiếp.
+## Cách mình làm một dự án
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/process-dark.svg">
+  <img src="assets/process-light.svg" alt="Phân tích → Thiết kế → Cài đặt → Kiểm thử → Triển khai" width="100%">
+</picture>
 
 <br>
 
 ## Kỹ năng
 
-| Lĩnh vực | Công nghệ |
-|:--|:--|
-| Phân tích nghiệp vụ | Use case, đặc tả use case, quy tắc nghiệp vụ, user story (Given / When / Then), ERD, sơ đồ quy trình, ma trận truy vết |
-| Backend | PHP 8, Laravel, REST API, Sanctum, Queue, Node.js, Express |
-| Cơ sở dữ liệu | MySQL, thiết kế schema, transaction, xử lý đồng thời |
-| Frontend | HTML, CSS, JavaScript, Blade, Alpine.js, Socket.IO, PWA |
-| Triển khai | Docker, GitHub Actions, Render, Git |
-| Tích hợp | VNPay, SMTP / email |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" alt="Phân tích nghiệp vụ: use case, đặc tả use case, quy tắc nghiệp vụ, user story, ERD, ma trận truy vết. Backend: PHP 8, Laravel, REST API, Sanctum, Queue, Node.js, Express, Socket.IO. Cơ sở dữ liệu: MySQL, SQLite, transaction, khóa dòng. Frontend: HTML, CSS, JavaScript, Blade, Alpine.js, PWA. Triển khai: Git, Docker, GitHub Actions, Render, PHPUnit. Tích hợp: VNPay, SMTP, webhook." width="100%">
+</picture>
 
 <br>
 
 ## Dự án
 
-### SportBook &nbsp;—&nbsp; Hệ thống đặt sân thể thao trực tuyến
+### ParcelHub
+
+**Hệ thống quản lý chuyển phát nhiều bưu cục** &nbsp;·&nbsp; dự án cá nhân, từ phân tích use case đến triển khai
+
+[Dùng thử](https://parcelhub.onrender.com) &nbsp;·&nbsp; [Tài liệu phân tích nghiệp vụ](https://github.com/hoangthitramy/parcelhub/tree/main/docs/ba) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/parcelhub)
+
+<img src="https://raw.githubusercontent.com/hoangthitramy/parcelhub/HEAD/docs/screenshots/admin-reports.png" alt="ParcelHub, trang tổng quan" width="100%">
+
+<table>
+  <tr>
+    <td width="33%"><img src="https://raw.githubusercontent.com/hoangthitramy/parcelhub/HEAD/docs/screenshots/postman.png" alt="Việc hôm nay của bưu tá"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/hoangthitramy/parcelhub/HEAD/docs/screenshots/hub-bag.png" alt="Đóng túi tại bưu cục"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/hoangthitramy/parcelhub/HEAD/docs/screenshots/cod.png" alt="Đối soát tiền thu hộ"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Việc hôm nay của bưu tá</sub></td>
+    <td align="center"><sub>Đóng túi theo hướng</sub></td>
+    <td align="center"><sub>Đối soát tiền thu hộ</sub></td>
+  </tr>
+</table>
+
+`Laravel 13` `MySQL` `Sanctum` `Blade` `PHPUnit` `Docker` `GitHub Actions`
+
+- **Phân tích:** 6 tác nhân, 17 use case, 35 quy tắc nghiệp vụ, user story có tiêu chí chấp nhận, ERD và ma trận truy vết từ use case tới code và test
+- **Nghiệp vụ:** tính cước theo vùng và khối lượng quy đổi, tìm tuyến nhanh nhất bằng Dijkstra, chặn bỏ nhầm túi và giao túi lên xe sai hướng, tự chuyển hoàn sau 3 lần phát lỗi
+- **Tiền thu hộ:** bưu tá nộp cuối ca, số tiền đếm phải khớp sổ đến từng đồng mới lập được phiếu nộp
+- **Chất lượng:** 44 test tự động, mọi bước chuyển trạng thái chạy trong transaction có khóa dòng, CI build và chạy thử image Docker
+
+<br>
+
+### SportBook
+
+**Đặt sân thể thao trực tuyến** &nbsp;·&nbsp; dự án cá nhân, thực hiện toàn bộ
+
+[Dùng thử](https://sportbook-s9m2.onrender.com) &nbsp;·&nbsp; [Tài liệu API](https://sportbook-s9m2.onrender.com/docs/api) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/sportbook)
 
 <img src="https://raw.githubusercontent.com/hoangthitramy/sportbook/HEAD/docs/screenshots/cover.png" alt="SportBook" width="100%">
 
-| | |
-|:--|:--|
-| **Loại dự án** | Cá nhân, thực hiện toàn bộ |
-| **Công nghệ** | Laravel 13, MySQL, Sanctum, Node.js, Socket.IO, VNPay, Docker, GitHub Actions |
-| **Liên kết** | [Demo](https://sportbook-s9m2.onrender.com) &nbsp;·&nbsp; [Tài liệu API](https://sportbook-s9m2.onrender.com/docs/api) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/sportbook) |
+<table>
+  <tr>
+    <td width="33%"><img src="https://raw.githubusercontent.com/hoangthitramy/sportbook/HEAD/docs/screenshots/venue.png" alt="Trang sân"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/hoangthitramy/sportbook/HEAD/docs/screenshots/booking.png" alt="Đặt sân"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/hoangthitramy/sportbook/HEAD/docs/screenshots/owner.png" alt="Trang chủ sân"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Chọn sân và khung giờ</sub></td>
+    <td align="center"><sub>Đặt sân, đặt cọc</sub></td>
+    <td align="center"><sub>Quản lý dành cho chủ sân</sub></td>
+  </tr>
+</table>
 
-- Xây dựng REST API cho hai nhóm người dùng: người chơi đặt sân và chủ sân quản lý
-- Đồng bộ lịch sân theo thời gian thực bằng Socket.IO khi có lượt đặt hoặc hủy
-- Tích hợp đặt cọc qua VNPay, xử lý IPN, giữ chỗ có thời hạn và quản lý vòng đời đơn đặt
-- Ngăn trùng lịch bằng transaction và khóa dòng (`lockForUpdate`), áp dụng cho cả đơn online và đơn tại quầy
-- Thiết lập CI với GitHub Actions, đóng gói và triển khai bằng Docker
+`Laravel 13` `MySQL` `Sanctum` `Node.js` `Socket.IO` `VNPay` `Docker` `GitHub Actions`
 
-<br>
-
-### ParcelHub &nbsp;—&nbsp; Hệ thống quản lý chuyển phát
-
-<img src="https://raw.githubusercontent.com/hoangthitramy/parcelhub/HEAD/docs/screenshots/admin-reports.png" alt="ParcelHub" width="100%">
-
-| | |
-|:--|:--|
-| **Loại dự án** | Cá nhân, từ phân tích use case đến cài đặt |
-| **Công nghệ** | Laravel 13, MySQL, Sanctum, Blade, Docker, GitHub Actions |
-| **Liên kết** | [Demo](https://parcelhub.onrender.com) &nbsp;·&nbsp; [Tài liệu phân tích nghiệp vụ](https://github.com/hoangthitramy/parcelhub/tree/main/docs/ba) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/parcelhub) |
-
-- Phân tích 6 tác nhân, 17 use case; bộ tài liệu BA gồm đặc tả use case, 35 quy tắc nghiệp vụ, user story kèm tiêu chí chấp nhận, ERD và ma trận truy vết tới code, test
-- Mỗi vai trò (khách hàng, quầy, bưu tá, bưu cục, tài xế, quản trị) có màn hình làm việc riêng
-- Tạo đơn kèm tính cước theo vùng, khối lượng quy đổi và dự đoán tuyến đi bằng thuật toán Dijkstra trên mạng lưới bưu cục
-- Chia chọn, đóng túi theo tuyến; chặn bỏ nhầm túi, giao túi lên xe sai hướng; tài xế báo sự cố tự lùi giờ giao của hàng trên xe
-- Tự chuyển hoàn sau 3 lần phát không thành công; in phiếu gửi có mã vạch Code 128
-- Đối soát tiền thu hộ giữa bưu tá và bưu cục: số tiền đếm phải khớp sổ mới lập được phiếu nộp
-- Trang tổng quan với biểu đồ sản lượng, doanh thu, tỷ lệ đúng hẹn; 44 test tự động, CI build và chạy thử image Docker
+- REST API cho hai nhóm người dùng: người chơi đặt sân và chủ sân quản lý
+- Lịch sân đồng bộ theo thời gian thực bằng Socket.IO khi có lượt đặt hoặc hủy
+- Đặt cọc qua VNPay, xử lý IPN, giữ chỗ có thời hạn và quản lý vòng đời đơn đặt
+- Chống trùng lịch bằng transaction và khóa dòng, áp dụng cho cả đơn online và đơn tại quầy
 
 <br>
 
-### TDT Hub &nbsp;—&nbsp; Website cộng đồng học sinh THPT Tống Duy Tân
+### TDT Hub
+
+**Website cộng đồng học sinh THPT Tống Duy Tân** &nbsp;·&nbsp; dự án cá nhân, đang vận hành với người dùng thật
+
+[Website](https://truongthpttongduytan.page.gd) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/tdt-hub)
 
 <img src="assets/tdt-hub.png" alt="TDT Hub" width="100%">
 
-| | |
-|:--|:--|
-| **Loại dự án** | Cá nhân, đang vận hành với người dùng thật |
-| **Công nghệ** | PHP 8 (không dùng framework), MySQL / PDO, JavaScript, PWA |
-| **Liên kết** | [Website](https://truongthpttongduytan.page.gd) &nbsp;·&nbsp; [Mã nguồn](https://github.com/hoangthitramy/tdt-hub) |
+`PHP 8 (không framework)` `MySQL / PDO` `JavaScript` `PWA`
 
-- Phát triển các chức năng bảng tin, hỏi đáp, kho tài liệu ôn thi, câu lạc bộ, danh bạ cựu học sinh và trang quản trị
-- Tự xây dựng router, SMTP client có hàng đợi email và cơ chế nâng cấp cơ sở dữ liệu theo phiên bản
-- Hỗ trợ cài đặt trên điện thoại và truy cập ngoại tuyến (PWA), giao diện sáng / tối
-- Bảo mật: bcrypt, chống CSRF, giới hạn tần suất đăng nhập, kiểm soát tệp tải lên, header CSP / HSTS
+- Bảng tin, hỏi đáp, kho tài liệu ôn thi, câu lạc bộ, danh bạ cựu học sinh và trang quản trị
+- Tự xây dựng router, SMTP client có hàng đợi email, cơ chế nâng cấp cơ sở dữ liệu theo phiên bản
+- Cài được lên điện thoại, dùng được khi mất mạng (PWA), giao diện sáng / tối
+- Bảo mật: bcrypt, chống CSRF, giới hạn đăng nhập, kiểm soát tệp tải lên, header CSP / HSTS
+
+<br>
+
+<p align="center"><sub>Các bản dùng thử chạy trên gói miễn phí, lần mở đầu tiên có thể mất khoảng một phút để khởi động.</sub></p>
